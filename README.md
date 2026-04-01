@@ -1,6 +1,6 @@
 # Pytestcicd
 
-![Python Tests](https://github.com/<seu_usuario>/<seu_repositorio>/actions/workflows/python-app.yml/badge.svg)
+![Python Tests](https://github.com/jpserignolli/pytestcicd/actions/workflows/python-app.yml/badge.svg)
 
 Projeto de exemplo com Pytest e GitHub Actions.
 
